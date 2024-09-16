@@ -8,3 +8,6 @@ https://barionleg.github.io/svg-pan-zoom/
 https://barionleg.github.io/svg-pan-zoom/demo/multi-instance.html
 
 ![image](https://github.com/user-attachments/assets/bc071c3f-2a7f-4c92-993d-f3111f3303ce)
+
+http://barionleg.github.io/svg-pan-zoom/demo/custom-event-handlers.html
+
