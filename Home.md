@@ -44,3 +44,5 @@ Pan and zoom the SVG tiger on github pages:
 [Zooming just one SVG layer](http://barionleg.github.io/svg-pan-zoom/demo/layers.html)
 
 [Thumbnail Viewer](http://barionleg.github.io/svg-pan-zoom/demo/thumbnailViewer.html)
+
+![image](https://github.com/user-attachments/assets/4984a534-3a73-4b11-8613-bd4c4d628571)
